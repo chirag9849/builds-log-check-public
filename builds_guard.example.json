@@ -1,0 +1,11 @@
+{
+  "owner_name": "Your Name",
+  "pronoun": "their",
+  "builds_log_dir": "C:\\path\\to\\Builds Log",
+  "claude_doc_title": "",
+  "claude_doc_id": "",
+  "claude_doc_tool_id": "",
+  "extra_skip_patterns": [],
+  "min_files": 2,
+  "state_file": ""
+}

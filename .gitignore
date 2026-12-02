@@ -1,0 +1,9 @@
+builds_guard.local.json
+builds_guard_state.json
+*.bak*
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
