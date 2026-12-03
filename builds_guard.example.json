@@ -1,7 +1,7 @@
 {
-  "owner_name": "Your Name",
+  "owner_name": "",
   "pronoun": "their",
-  "builds_log_dir": "C:\\path\\to\\Builds Log",
+  "builds_log_dir": "",
   "claude_doc_title": "",
   "claude_doc_id": "",
   "claude_doc_tool_id": "",
